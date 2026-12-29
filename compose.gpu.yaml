@@ -1,0 +1,9 @@
+services:
+  ollama:
+    gpus: all
+    environment:
+      INFERENCE_DEVICE: gpu
+      NVIDIA_VISIBLE_DEVICES: all
+      NVIDIA_DRIVER_CAPABILITIES: compute,utility
+      CUDA_VISIBLE_DEVICES: !reset null
+      CUDA_CACHE_PATH: /root/.ollama/cuda-cache

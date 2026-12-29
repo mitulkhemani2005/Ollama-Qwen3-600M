@@ -1,0 +1,6 @@
+name: ollama-qwen3
+
+include:
+  - path:
+      - compose.yaml
+      - compose.gpu.yaml
